@@ -5,7 +5,7 @@
 ![Stack](https://img.shields.io/badge/Tech-Python%20%7C%20Splunk%20HEC%20%7C%20UDP-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey?style=for-the-badge)
 
-**UPDATES COMING SOON!**
+### **UPDATES TO V1.3 COMING SOON!**
 
 ## 🏁 What Is Project Apex?
 
