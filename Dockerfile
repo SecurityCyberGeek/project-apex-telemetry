@@ -4,7 +4,7 @@ FROM --platform=linux/amd64 python:3.10-slim
 # 2. Metadata
 LABEL maintainer="Timothy D. Harmon <info@securitycybergeek.com>"
 LABEL description="Project Apex Edge Validator - 60Hz Telemetry Gate"
-LABEL version="2.1"
+LABEL version="1.2"
 
 # 3. Security: Run as non-root user (CISSP Zero-Trust Standard)
 RUN useradd -m -u 1001 apexuser
